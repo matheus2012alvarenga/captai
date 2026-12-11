@@ -39,3 +39,23 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# permitir o modelo de variáveis de ambiente
+!.env.example
+
+# sessões do WhatsApp (credenciais do Baileys) — NUNCA versionar
+/whatsapp-worker/sessions/
+/whatsapp-worker/node_modules/
+
+# dados baixados da Receita Federal
+/scripts/.cache/
+/data/
+
+.vercel
+.env*
+
+# logs do worker (PM2)
+/whatsapp-worker/logs/
+
+# manter o modelo de variaveis de ambiente (precisa vir depois de .env*)
+!.env.example

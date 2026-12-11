@@ -1,0 +1,25 @@
+{
+  "$comentario": "Configuração do import da Receita Federal. Veja scripts/receita/config.ts para a descrição de cada campo.",
+  "ufs": [
+    "MG",
+    "SP"
+  ],
+  "cnaes": "nichos",
+  "municipiosIbge": [
+    3106200,
+    3550308
+  ],
+  "$municipios": "3106200 = Belo Horizonte, 3550308 = São Paulo. Deixe [] para o estado inteiro (não cabe no plano grátis).",
+  "incluirMei": false,
+  "somenteCelular": true,
+  "mes": "auto",
+  "pastaDados": "data/receita",
+  "limiteAvisoMB": 400,
+  "tamanhoLote": 1000,
+  "fonte": {
+    "baseUrl": "https://arquivos.receitafederal.gov.br/public.php/dav/files",
+    "webdavUrl": "https://arquivos.receitafederal.gov.br/public.php/webdav",
+    "shareToken": "gn672Ad4CF8N6TK",
+    "pasta": "Dados/Cadastros/CNPJ"
+  }
+}

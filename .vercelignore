@@ -1,0 +1,11 @@
+# O que NÃO sobe para a Vercel (segredos, dados pesados e o worker do WhatsApp, que roda em outro lugar)
+.env*
+!.env.example
+data/
+scripts/.cache/
+whatsapp-worker/sessions/
+whatsapp-worker/node_modules/
+node_modules/
+.next/
+*.tsbuildinfo
+whatsapp-worker/logs/
